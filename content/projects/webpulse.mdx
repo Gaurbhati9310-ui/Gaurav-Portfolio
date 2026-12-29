@@ -1,0 +1,34 @@
+---
+title: "webPulse"
+description: "Autonomous self-healing AI ecosystem radar built for Scrape-Verse Hackathon 2026 using Node.js ESM and Bright Data Scraper Studio."
+date: "08.2026"
+cover: "/assets/projects/webPulse AI.png"
+tech: ["Node.js", "JavaScript", "RESTful APIs", "Bright Data"]
+---
+
+## Overview
+
+**webPulse** is an autonomous intelligence radar and self-healing web scraper platform built for **Scrape-Verse Hackathon 2026**. It monitors fast-moving AI directories (Futurepedia, There's An AI For That, and Product Hunt) and repairs broken collectors automatically when target layouts drift.
+
+## Self-Healing Loop
+
+1. **Detect Anomaly / Schema Drift** — Flags null thresholds and missing fields.
+2. **Formulate Targeted Repair Prompt** — Generates a natural language fix instruction.
+3. **Invoke Bright Data Scraper Studio** — Runs `bdata scraper heal <collector_id> "<prompt>"`.
+4. **Verify & Auto-Approve** — Confirms schema compliance and calls `bdata scraper approve`.
+5. **Resume Extraction** — Streams clean intelligence into the dark glassmorphism radar dashboard.
+
+## Core API Endpoints
+
+| Endpoint | Method | Purpose |
+|---|---|---|
+| `/api/status` | `GET` | System health, collectors, tool counts & pulse metrics |
+| `/api/scrapers/:id/simulate-break` | `POST` | Inject layout drift to test anomaly detection |
+| `/api/scrapers/:id/heal` | `POST` | Execute AI self-healing loop and approve patch |
+| `/api/tools` | `GET` | Search, filter & sort indexed AI tools |
+| `/api/export?format=json\|csv` | `GET` | Export structured intelligence payload |
+
+## Links
+
+- **GitHub Repository:** [Gaurbhati9310-ui/webPulse](https://github.com/Gaurbhati9310-ui/webPulse)
+- **Live Demo:** *Deployment coming soon.*

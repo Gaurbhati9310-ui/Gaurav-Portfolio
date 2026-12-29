@@ -1,0 +1,31 @@
+---
+title: "VitalSense (SehatSetu)"
+description: "SIH 2026 (SIH26-26133) college-selected offline-first Android app uniting Patients, ASHA Workers, Doctors, and District Admins for rural healthcare."
+date: "10.2026"
+cover: "/assets/projects/vitalsense.jpeg"
+tech: ["Android", "Kotlin", "Jetpack Compose", "Room", "WorkManager", "CameraX", "ML Kit", "Firebase"]
+---
+
+## Overview
+
+**VitalSense (SehatSetu)** is a group project built for **Smart India Hackathon 2026 (Problem Statement: SIH26-26133)** and selected at the college level. It addresses specialist isolation, intermittent/zero cellular connectivity, paper prescription loss, low digital literacy, and delayed epidemic detection in rural healthcare ecosystems.
+
+## 4-in-1 Role Architecture
+
+1. **Patient Portal** — Instant multilingual UI switching (English, Hindi, Tamil, Marathi), offline ABHA health card with QR, specialist referral tracking, guided stress check-ins, and 1-tap SOS with cellular SMS fallback and 108 dialer.
+2. **ASHA Worker Portal** — Proxy patient intake, automated high-risk SpO2/BP/fever triage, sunlight high-contrast outdoor mode, household registry, and zero-block offline surveying.
+3. **Doctor Portal** — Live OPD queue, closed-loop specialist referral network across 8 specialties, CameraX + AudioRecord tele-consultation room with floating Tele-Vitals HUD, and digital prescription writer.
+4. **District Admin Portal** — Village outbreak heat maps, IPD bed/OT/equipment monitoring, and instant broadcast directives to field workers.
+
+## Key Technical Highlights
+
+- **Offline-First Engine:** Local **Room SQLite** single source of truth + transactional outbox (`syncState = PENDING_SYNC`) synced via **WorkManager** with exponential backoff.
+- **ML Kit Prescription Digitization:** Document scanner + on-device OCR + Levenshtein fuzzy matching & clinical shorthand expansion (`BD`, `TDS`, `HS`).
+- **Real-Time Network Monitoring:** Classifies `ONLINE`, `SLOW_NETWORK`, and `OFFLINE` states using Android `ConnectivityManager`.
+- **Automated Testing:** Unit tests covering referral transitions, OCR shorthand expansion, ASHA triage calculations, and Room outbox sync.
+
+## Downloads & Links
+
+- **GitHub Repository:** [alexansh/VitalSense](https://github.com/alexansh/VitalSense)
+- **APK Releases (v1.6.0):** [GitHub Releases](https://github.com/alexansh/VitalSense/releases/tag/version)
+- **Direct Debug APK:** [app-debug.apk](https://github.com/alexansh/VitalSense/releases/download/version/app-debug.apk)
