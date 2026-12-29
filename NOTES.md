@@ -1,6 +1,6 @@
 # Gaurav Bhati Portfolio — Build Notes (`NOTES.md`)
 
-Reference architecture: `AnniiGCP/Aniket-Portfolio` (Next.js 15 App Router, TypeScript, Tailwind CSS v4, Radix UI, Motion, CMDK, MDX).
+(Next.js 15 App Router, TypeScript, Tailwind CSS v4, Radix UI, Motion, CMDK, MDX).
 Goal: Same folder structure, exact same file names & features, customized with **Gaurav Bhati's** resume data.
 
 ---
