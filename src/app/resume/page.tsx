@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArrowSquareOut, DownloadSimple } from "@phosphor-icons/react/dist/ssr";
 import { Container } from "@/components/container";
 import { resumeConfig } from "@/config/resume";
@@ -22,7 +21,7 @@ export default function ResumePage() {
           </div>
 
           <div className="flex flex-wrap gap-2">
-            <Link
+            <a
               href={resumeConfig.viewUrl}
               target="_blank"
               rel="noopener noreferrer"
@@ -30,8 +29,8 @@ export default function ResumePage() {
             >
               Open PDF
               <ArrowSquareOut className="size-4" />
-            </Link>
-            <Link
+            </a>
+            <a
               href={resumeConfig.downloadUrl}
               target="_blank"
               download="Gaurav_Bhati_Resume.pdf"
@@ -40,7 +39,7 @@ export default function ResumePage() {
             >
               Download
               <DownloadSimple className="size-4" />
-            </Link>
+            </a>
           </div>
         </div>
       </Container>

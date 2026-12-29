@@ -61,7 +61,7 @@ Goal: Same folder structure, exact same file names & features, customized with *
 | `src/app/layout.tsx` | Root HTML shell, fonts & global providers | `Geist` + `Geist_Mono` (`next/font/google`), `defaultTheme="dark"`, `TooltipProvider`, Vercel Analytics & SpeedInsights *(connects to Milestone 3, 6 & 7 files)* |
 | `src/app/not-found.tsx` | Custom 404 page | `noindex, nofollow` SEO meta + Home button |
 
-> **Confirmed Details:** Email = `gaurbhati9310@gmail.com` · Site URL = `https://gauravbhati.dev`
+> **Confirmed Details:** Email = `gaurbhati9310@gmail.com` · Site URL = `https://gauravbhatidev.vercel.app`
 > **Note:** `layout.tsx` & `site-header.tsx` abhi Milestone 3 (`src/config/navigation.ts`, `meta.ts`), Milestone 6 (`command-menu.tsx`, `cursor-pet.tsx`) aur Milestone 7 (`person-json-ld.tsx`, `google-analytics.tsx`) ko import karte hain — final `npm run build` Milestone 7 pe verify hoga (zero fake throwaway stubs).
 
 ---
@@ -71,7 +71,7 @@ Goal: Same folder structure, exact same file names & features, customized with *
 | File | Kya kaam karti hai | Key Points (Interview / Viva ke liye) |
 |---|---|---|
 | `src/config/hero.ts` | Name, email, bio, avatar, timezone & social links | `Gaurav Bhati`, `gaurbhati9310@gmail.com`, `Greater Noida`, `Asia/Kolkata`, X handle placeholder (`cal.com` skipped) |
-| `src/config/meta.ts` | Global SEO metadata config | Title, description, `https://gauravbhati.dev`, GitHub username `Gaurbhati9310-ui`, OG image path |
+| `src/config/meta.ts` | Global SEO metadata config | Title, description, `https://gauravbhatidev.vercel.app`, GitHub username `Gaurbhati9310-ui`, OG image path |
 | `src/config/about.ts` | `/about` page narrative, traits, principles & hobbies | GL Bajaj 8.76 CGPA, internships, hackathons, **Beyond the code** (reading, traveling, music, chess, running, writing books, movies) |
 | `src/config/education.ts` | Education history & skill badges | B.Tech CSE (Sep 2024–2028, 8.76 CGPA) + Class XII (2022, 84.4%) |
 | `src/config/experience.ts` | Work & virtual simulation timeline | Unified Mentor, YuvaIntern, 1M1B Bootcamp, Tata Group / Forage |
